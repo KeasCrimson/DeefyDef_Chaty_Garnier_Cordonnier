@@ -3,8 +3,10 @@ Application web de gestion de playlists audio
 Aloys Chaty, Garnier Ronan, Cordonnier Benjamin  
 
 Webetu:
+webetu.iutnc.univ-lorraine.fr/~e11281u/DEEFY_Chaty_Garnier_Cordonnier/
 
 GitHub:
+https://github.com/KeasCrimson/DeefyDef_Chaty_Garnier_Cordonnier
 
 Présentation du projet:
 Le projet est une application permettant à un utilisateur de créer des playlists avec ses propres pistes audio:  
